@@ -1,4 +1,4 @@
-// Custom 4x7 uppercase font, made by JKO (OLED4x7-Regular.ttf), converted to the Adafruit GFX format.
+// Custom 4x7 uppercase font, made by Joaquin Contreras Soto (Contrafonts.cl) (OLED4x7-Regular.ttf), converted to the Adafruit GFX format.
 // Glyph rows are packed top to bottom; yOffset 0 means the cursor y is the top of the letter.
 // Characters without a glyph (lowercase, most punctuation) draw nothing.
 #pragma once
